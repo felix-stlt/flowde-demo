@@ -35,6 +35,6 @@ A first physical prototype.
 
 ## Credits
 
-Built by [@felx011-7](https://github.com/felx011-7) with the help of AI tools. Simulated with [MuJoCo](https://mujoco.org). An earlier version used the open source [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) geometry (Apache 2.0).
+Built by [@felix-stlt](https://github.com/felix-stlt) with the help of AI tools. Simulated with [MuJoCo](https://mujoco.org). An earlier version used the open source [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) geometry (Apache 2.0).
 
 Video and images © 2026 Flowde. All rights reserved.
