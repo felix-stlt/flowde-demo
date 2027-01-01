@@ -1,6 +1,6 @@
 # Flowde: simulation demo
 
-A home robot that tidies the kitchen. **It only exists in simulation for now.**
+A robot that tidies your whole home. **It only exists in simulation for now.**
 
 > **This is a showcase, not an open source release.** It holds a video and results. The code is private.
 
